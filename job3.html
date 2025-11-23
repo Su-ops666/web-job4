@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>打击乐社 - 节奏与激情的碰撞</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            line-height: 1.8;
+            color: #0a1f44; /* 深蓝色文字 */
+            margin: 0;
+            padding: 0;
+            background-color: white; /* 背景保持白色 */
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        .nav-links {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.9); /* 白色半透明背景 */
+            color: #0a1f44; /* 深蓝色文字 */
+            padding: 10px;
+            border-radius: 5px;
+            z-index: 100;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid #0a1f44; /* 深蓝色边框 */
+        }
+        .nav-links a {
+            color: #0a1f44; /* 导航链接深蓝色 */
+            margin: 0 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .section {
+            margin-bottom: 80px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* 浅阴影 */
+            background: white; /* 区块背景白色 */
+            border: 1px solid rgba(10, 31, 68, 0.1); /* 深蓝色边框 */
+        }
+        .section h2 {
+            color: #0a1f44; /* 标题深蓝色 */
+            border-bottom: 2px solid #0a1f44; /* 深蓝色边框 */
+            padding-bottom: 10px;
+        }
+        .back-to-top {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 8px 15px;
+            background: #0a1f44; /* 深蓝色背景 */
+            color: white; /* 白色文字 */
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .back-to-top:hover {
+            background: #1e90ff; /* 悬停时道奇蓝 */
+            transform: translateY(-2px);
+        }
+        .audio-container {
+            margin-top: 20px;
+            background: rgba(10, 31, 68, 0.05); /* 深蓝色半透明背景 */
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(10, 31, 68, 0.2);
+        }
+        audio {
+            width: 100%;
+            outline: none;
+        }
+        form {
+            background: rgba(10, 31, 68, 0.05); /* 深蓝色半透明背景 */
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid rgba(10, 31, 68, 0.2);
+        }
+        input[type="text"],
+        input[type="tel"] {
+            background: white; /* 输入框白色背景 */
+            border: 1px solid rgba(10, 31, 68, 0.3); /* 深蓝色边框 */
+            color: #0a1f44; /* 深蓝色文字 */
+            padding: 8px;
+            border-radius: 4px;
+            width: 70%;
+        }
+        button[type="submit"] {
+            padding: 10px 20px;
+            background: #0a1f44; /* 深蓝色背景 */
+            color: white; /* 白色文字 */
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        button[type="submit"]:hover {
+            background: #1e90ff; /* 悬停时道奇蓝 */
+        }
+    </style>
+</head>
+<body>
+	  <audio src="my-music.mp3" autoplay="autoplay" controls="controls" loop="loop"></audio>
+	                          <div align="center"> <h1>校园打击乐社纳新</h1></div>
+    <div class="nav-links">
+        <a href="#intro">社团简介</a> |
+        <a href="#schedule">活动安排</a> |
+        <a href="#gallery">风采展示</a> |
+        <a href="#stories">社员故事</a> |
+        <a href="#register">在线报名</a>
+    </div>
+
+    <div class="container">
+        <section id="intro" class="section">
+            <h2>一、社团简介</h2>
+            <p>
+                打击乐社成立于2010年，是校内最具活力的音乐社团之一。我们以"探索节奏的无限可能"为宗旨，
+                汇聚了来自不同专业的打击乐爱好者，涵盖爵士鼓、非洲鼓、中国鼓、拉丁打击乐等多种风格。
+                社团定期邀请国内外知名打击乐演奏家开展大师课，并组织参与校内外演出、比赛及文化交流活动。
+                无论是零基础的新手还是经验丰富的乐手，都能在这里找到属于自己的节奏舞台。
+            </p>
+            <a href="#" class="back-to-top">返回顶部</a>
+        </section>
+
+        <section id="schedule" class="section">
+            <h2>二、活动安排</h2>
+            <p>
+                为了让大家更好地了解吉他社的日常，本学期计划安排如下几项主要活动。 具体时间可能会根据学校统一安排略作调整，详情请关注社团通知。
+				此外，社团积极参与校庆、迎新晚会等大型活动，
+                并定期组织户外打击乐体验活动，让音乐融入自然。
+				<table width="1100" border="1" height="300" cellspacing="0">
+					<tr><th colspan="4">2025秋季学期活动安排表</th>
+					<tr><th> 活动名称<th>活动时间<th>活动地点<th>负责人
+					<tr><td>新成员见面会<td>9.6 周六晚七点<td rowspan="2">文渊C129<td>赵刚龙
+					<tr><td>打击乐基础教学公开课<td>9.12 周六下午四点<td>李大牙
+					<tr><td>校园草地弹唱会<td>9.21 周天晚七点半<td>学校操场<td>苏西
+					<tr><td>期末专场音乐会<td>1.1 周四上午十点<td>学校大礼堂<td>乔尼亚
+				</table>
+				上表仅列出了部分代表性活动，日常还会有小型即兴合奏、经验分享等活动， 欢迎有想法、有创意的同学参与策划。
+            </p>
+            <a href="#" class="back-to-top">返回顶部</a>
+        </section>
+
+        <section id="gallery" class="section">
+            <h2>三、风采展示</h2>
+            <p>
+                在这里，你可以看到社团成员在舞台上的精彩瞬间：从激情四溢的爵士鼓独奏，
+                到气势磅礴的中国鼓合奏；从充满异域风情的非洲鼓表演，到创意十足的打击乐与舞蹈融合节目。
+                我们鼓励成员突破传统，尝试将打击乐与电子音乐、戏剧等元素结合，打造独一无二的艺术体验。
+				点击图片，可以查看更详细的活动介绍页面。
+				<h4>打击乐社活动简介</h4>
+				    <a href="club_intro.html">
+				        <img src="p1.jpeg" alt="活动图片" width="500" height="500">
+				    </a>
+				    <br>&nbsp;&nbsp;&nbsp;&nbsp;活动基本信息：
+				    活动名称：校园打击乐小型音乐会
+				    活动时间：2025年5月
+				    活动地点：学生活动中心201
+
+            </p>
+            
+            <div>
+                <h3>视频展示</h3>
+               <embed src="vedio.mp4" width="500" height="500"loop="true"/>
+            </div>
+            
+            <a href="#" class="back-to-top">返回顶部</a>
+        </section>
+
+        <section id="stories" class="section">
+            <h2>四、社员故事</h2>
+            <p>
+                "加入打击乐社是我大学生活最正确的决定！"——大二成员小李<br>
+                "我从一个连鼓棒都拿不稳的新手，到现在能独立演奏复杂曲目，离不开社团的耐心指导。"——大三成员小宫<br>
+                像小李这样的故事还有很多：有人通过打击乐找到了职业方向，有人在这里收获了友谊，
+                还有人将打击乐作为缓解压力的方式，发现了全新的自己。
+            </p>
+            <a href="#" class="back-to-top">返回顶部</a>
+        </section>
+
+        <section id="register" class="section">
+            <h2>五、在线报名</h2>
+            <p>
+                无论你是想学习一门新技能，还是寻找志同道合的伙伴，打击乐社都欢迎你的加入！
+                报名条件：热爱音乐，对打击乐有兴趣，每周能保证至少2小时参与活动。
+                报名方式：填写下方表单，或扫描二维码加入招新群。我们将在收到申请后3个工作日内联系你。
+            </p>
+           <form action="/cgi-bin/post-information" method="post">
+               <h2>击打乐社报名表</h2>
+               
+               姓名：<input type="text" name="name" size="12"><br><br>
+               
+               性别：
+               <input type="radio" name="gender" value="男" checked>男
+               <input type="radio" name="gender" value="女">女<br><br>
+               
+               出生日期：
+               <input type="text" name="year" size="4">年
+               <input type="text" name="month" size="2">月
+               <input type="text" name="day" size="2">日<br><br>
+               
+               联系方式：<br>
+               手机：<input type="tel" name="phone" size="15"><br>
+               邮箱：<input type="email" name="email" size="20"><br><br>
+               
+               是否有击打乐基础：<br>
+               <input type="radio" name="level" value="无基础" checked>无基础<br>
+               <input type="radio" name="level" value="会几首简单曲目">会几首简单曲目<br>
+               <input type="radio" name="level" value="可独立弹唱">可独立弹唱<br><br>
+               
+               兴趣方向（可多选）：<br>
+               <input type="checkbox" name="interest" value="打鼓">打鼓<br>
+               <input type="checkbox" name="interest" value="打锣">打锣<br>
+               <input type="checkbox" name="interest" value="组建乐队">组建乐队<br>
+               <input type="checkbox" name="interest" value="原创歌曲创作">原创歌曲创作<br>
+               <input type="checkbox" name="interest" value="录音与后期">录音与后期<br><br>
+               
+               年级：
+               <select name="grade">
+                   <option value="大一" selected>大一</option>
+                   <option value="大二">大二</option>
+                   <option value="大三">大三</option>
+                   <option value="大四">大四</option>
+                   <option value="研究生">研究生</option>
+               </select><br><br>
+               
+               自我介绍：<br>
+               <textarea name="introduction" rows="5" cols="50">请简单介绍自己、以及加入击打乐社的理由……</textarea><br><br>
+               
+               是否服从活动安排：
+               <input type="radio" name="arrangement" value="是" checked>是
+               <input type="radio" name="arrangement" value="否">否<br><br>
+               
+               <center>
+                   <input type="submit" value="提交报名">
+                   <input type="reset" value="重置表单">
+               </center>
+           </form>
+            <a href="#" class="back-to-top">返回顶部</a>
+        </section>
+    </div>
+</body>
+</html>
